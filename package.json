@@ -46,7 +46,7 @@
     "tailwind-merge": "^2.3.0",
     "typescript": "5.0.3",
     "typewriter-effect": "^2.21.0",
-    "uuid": "9.0.0"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@types/uuid": "^9.0.8",
