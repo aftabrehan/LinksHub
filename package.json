@@ -30,7 +30,7 @@
     "firestore-export-import": "^1.4.0",
     "fuse.js": "^7.1.0",
     "git": "^0.1.5",
-    "next": "13.4.3",
+    "next": "15.5.24",
     "next-themes": "^0.2.1",
     "pnpm": "^8.15.9",
     "prettier": "^2.8.8",
